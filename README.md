@@ -92,6 +92,17 @@ A curated, practical list of circuit simulators for kids, students, makers, educ
 - **Cost / source:** Free and [open source](https://github.com/OpenCircuits/OpenCircuits)
 - **Links:** [OpenCircuits](https://opencircuits.io/) · [Source code](https://github.com/OpenCircuits/OpenCircuits)
 
+## Mobile learning tools
+
+### Circuit Quest
+
+- **Best for:** Beginners exploring electronics through guided mobile builds and quests
+- **What it does:** Provides a 3D circuit workbench, simulation of included Arduino sketches, a virtual multimeter, and step-by-step breadboard guides.
+- **Platform:** Android and iOS (iPhone/iPad); app installation required, no account required
+- **Cost:** Free core designer, simulator, lessons and progression; optional Plus subscription for advanced missions and builds. Free Android and iPhone play can show ads after completed quests/builds; iPad play is ad-free.
+- **Link:** [Official site](https://www.blackravenai.com/apps/circuit-quest/)
+- **Disclosure:** Submitted by the developer, BlackRaven AI LLC.
+
 ## Desktop and engineering tools
 
 ### Logisim-evolution
