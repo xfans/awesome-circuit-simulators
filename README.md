@@ -36,6 +36,14 @@ A curated, practical list of circuit simulators for kids, students, makers, educ
 - **Cost:** Free
 - **Link:** [Open the simulation](https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc)
 
+### VoltLab
+
+- **Best for:** Introductory physics and electrical engineering lessons on the relationship between voltage, resistance, and current
+- **What it does:** The guided Ohm’s law experiment lets learners vary voltage and resistance independently and observe the resulting current.
+- **Platform:** Browser; mobile apps are also available
+- **Cost:** Browser experiment free without an account; optional paid advanced course in the mobile app
+- **Links:** [Open the Ohm’s law experiment](https://voltlab.club/?section=law-demo&preset=ohmLawScreen&locale=en) · [Official website](https://voltlab.club/)
+
 ### Tinkercad Circuits
 
 - **Best for:** Breadboard wiring, Arduino beginners, and classroom projects
