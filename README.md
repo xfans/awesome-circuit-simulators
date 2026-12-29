@@ -92,6 +92,15 @@ A curated, practical list of circuit simulators for kids, students, makers, educ
 - **Cost / source:** Free and [open source](https://github.com/OpenCircuits/OpenCircuits)
 - **Links:** [OpenCircuits](https://opencircuits.io/) · [Source code](https://github.com/OpenCircuits/OpenCircuits)
 
+### GateMeld
+
+- **Best for:** Zero-login browser digital logic design, Karnaugh maps, 40 interactive challenges, and HDL testbench export
+- **What it does:** Simulates combinational and sequential logic gates, flip-flops, MSI blocks, 4/8/16-bit buses, and custom ICs with step-by-step clock waveform tracing, 2–5 variable Quine-McCluskey K-Map minimization, and Verilog/SystemVerilog/VHDL testbench generation in an offline-capable PWA.
+- **Platform:** Browser (offline PWA)
+- **Cost:** Free (no account required); [source repository](https://github.com/SiD4422/gatemeld)
+- **Links:** [Simulator](https://gatemeld.com/simulator) · [K-Map Solver](https://gatemeld.com/kmap) · [GitHub](https://github.com/SiD4422/gatemeld)
+- **Disclosure:** GateMeld is maintained by the contributor of this entry.
+
 ## Desktop and engineering tools
 
 ### Logisim-evolution
